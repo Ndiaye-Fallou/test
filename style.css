@@ -1,0 +1,251 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    padding-top: 180px;
+    padding-left: 180px;
+    padding-right: 180px;
+}
+
+header{
+    background-color: #692402;
+    color: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 9999;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    padding-left: 150px;
+    padding-right: 150px;
+}
+
+.logo{
+    width: 50px;
+    height: 50px;
+    border: 1px solid white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 17px;
+}
+
+.menu{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-top: 15px;
+    /* width: 25%; */
+    font-size: 18px;
+}
+
+.lien{
+    text-decoration: none;
+    color: white;
+}
+
+/* Accueil */
+#Accueil{
+    height: 330px;
+    /* border: 1px solid black; */
+    border-radius: 10px;
+    background-image: url(photo_5_2026-03-26_20-47-53.jpg);
+    background-size: cover;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.b1{
+    font-size: 2rem;
+}
+.p1{
+    font-size: 16px;
+}
+
+/* A propos */
+#propos{
+   margin-top: 100px;
+   /* border: 1px solid black; */
+   /* height: 300px; */
+}
+
+.Text_1{
+    color: #692402;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.grid-container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.grid-template{
+    /* background-color: yellow;
+    height: 50px; */
+    border: 1px solid black;
+    height: 150px;
+    border-radius: 5px;
+    background-color: white;
+    box-shadow: 2px 0 0 1px #692402;
+    padding-left: 20px;
+    transition: 0.4s;
+}
+.grid-template:hover{
+    transform: scale(1.02);
+}
+
+.Txt_2{
+    color: #692402;
+}
+
+.Par_2{
+    color: #692402;
+}
+
+/* Galerie */
+#Galerie{
+    margin-top: 100px;
+    /* border: 1px solid black; */
+}
+
+.grid-contain{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.template_1{
+    border: 1px solid #692402;
+    border-radius: 10px;
+    height: 250px;
+    background-image: url(P1.jpg);
+    background-size: cover;
+    padding-left: 20px;
+    transition: 0.4s;
+}
+.template_1:hover{
+    transform: scale(1.02);
+}
+.template_2 {
+    border: 1px solid #692402;
+    border-radius: 10px;
+    height: 250px;
+    background-image: url(P2.jpg);
+    background-size: cover;
+    padding-left: 20px;
+    transition: 0.4s;
+}
+.template_2:hover{
+    transform: scale(1.02);
+}
+.template_3 {
+    border: 1px solid #692402;
+    border-radius: 10px;
+    height: 250px;
+    background-image: url(P3.jpg);
+    background-size: cover;
+    padding-left: 20px;
+    transition: 0.4s;
+}
+.template_3:hover{
+    transform: scale(1.02);
+}
+.template_4 {
+    border: 1px solid #692402;
+    border-radius: 10px;
+    height: 250px;
+    background-image: url(P4.jpg);
+    background-size: cover;
+    padding-left: 20px;
+    transition: 0.4s;
+}
+.template_4:hover{
+    transform: scale(1.02);
+}
+.template_5 {
+    border: 1px solid #692402;
+    border-radius: 10px;
+    height: 250px;
+    background-image: url(P1.jpg);
+    background-size: cover;
+    padding-left: 20px;
+    transition: 0.4s;
+}
+.template_5:hover{
+    transform: scale(1.02);
+}
+.template_6 {
+    border: 1px solid #692402;
+    border-radius: 10px;
+    height: 250px;
+    background-image: url(P2.jpg);
+    background-size: cover;
+    padding-left: 20px;
+    transition: 0.4s;
+}
+.template_6:hover{
+    transform: scale(1.02);
+}
+
+.Txt_Gal{
+    color: white;
+    margin-top: 170px;
+}
+
+.P_txt_Gal{
+    color: white;
+    /* margin-top: 170px; */
+    font-size: 17px;
+}
+
+#Newsletter{
+    border: 1px solid #692402;
+    border-radius: 10px;
+    box-shadow: 0 1px 0 1px #692402;
+    height: 400px;
+    margin-top: 50px;
+    padding-top: 50px;
+    align-items: center;
+    text-align: center;
+}
+.txt_News{
+    color: #692402;
+}
+.input_text{
+    border: 1px solid black;
+    height: 40px;
+    width: 60%;
+    border-radius: 5px;
+    padding-left: 10px;
+}
+.Envoyer{
+    background-color: #692402;
+    height: 40px;
+    width: 200px;
+    border-radius: 5px;
+    color: white;
+}
+
+footer{
+    margin-top: 80px;
+    height: 50px;
+    border-radius: 10px;
+    background-color: #692402;
+    color: white;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+
+}
